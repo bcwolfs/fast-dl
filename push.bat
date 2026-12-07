@@ -1,4 +1,5 @@
 @echo off
+cd fast-dl
 git init
 git add .
 git status
@@ -7,8 +8,10 @@ if errorlevel 2 goto :no
 if errorlevel 1 goto :yes
 
 :yes
-git commit -m "hello"
-git push
+set "user_input="
+set /p "user_input=ok type what you want: "
+git commit -m "%user_input%"
+echo very tuff
 goto :end
 
 :no
