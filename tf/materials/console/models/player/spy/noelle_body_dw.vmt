@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "console/models/player/spy/noelle_body_dw_red"
+    "$nocull" "1"
+    "$nodecal" "1"
+    "$model" "1"
+    "$alphatest" "1"
+
+ 
+    "$phong" "1"
+    "$phongexponent" "80"
+    "$phongboost" "0"
+    "$halflambert" "1"
+
+ 
+         }
+
