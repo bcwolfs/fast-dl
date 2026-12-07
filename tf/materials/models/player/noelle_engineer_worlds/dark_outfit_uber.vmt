@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+ "$basetexture" "models/player/noelle_engineer_worlds/dark_world"
+ "$invulnlevel" "1"
+ "$envmap" "env_cubemap"
+ "$envmaptint" "[.24 .24 .32]"
+}

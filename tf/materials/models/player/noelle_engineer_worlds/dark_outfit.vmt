@@ -1,0 +1,5 @@
+UnlitGeneric
+{
+ "$basetexture" "models/player/noelle_engineer_worlds/dark_world"
+ "$model" "1"
+}

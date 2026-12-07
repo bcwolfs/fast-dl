@@ -1,0 +1,8 @@
+UnlitGeneric
+{
+ "$basetexture" "models/player/noelle_engineer_worlds/hidden"
+ "$model" "1"
+ "$alphatest" "1"
+ "$alphatestreference" "0.5"
+ "$no_draw" "1"
+}
