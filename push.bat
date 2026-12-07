@@ -1,33 +1,25 @@
 @echo off
-cd fast-dl
 git init
 git add .
 git status
-choice /c yn /m "is this ok?"
+choice /c yn /m "is this ok? please check :)"
 if errorlevel 2 goto :no
 if errorlevel 1 goto :yes
 
 :yes
 set "user_input="
-set /p "user_input=ok type what you want then its gonna push: "
+set /p "user_input=ok type funny changes: "
 git commit -m "%user_input%"
 git push
 echo =======================================
 echo very tuff
 echo =======================================
-choice /c yn /m "ok now do you wanna copy funy to serber?"
-if errorlevel 2 goto :no2
-if errorlevel 1 goto :yes2
+goto :end
 
 :no
-echo then GET IT RIGHT DUMBASS!!!!
-pause
+cls
+echo THEN GET IT RIGHT DUMBASS!!!!
+goto :end
 
-:yes2
-xcopy /s "tf" "C:\Users\bruni\Desktop\tf2 server\tf"
-echo tuff?
-pause
-
-:no2
-echo ok bye bye
+:end
 pause
