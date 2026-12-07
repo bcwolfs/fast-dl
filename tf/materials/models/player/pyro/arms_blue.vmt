@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "models\player\pyro\arms_blue"
+	"$nolod" "1"
+	"$lightwarptexture" "models/player/pyro/pyro_lightwarp"
+}

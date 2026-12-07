@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"console/models/player/payday2/dallas/uber/eyeball_invuln"
+	"$surfaceprop"	"flesh"
+
+	// self-illuminant properties
+	"$detail"	"console/models/player/payday2/dallas/uber/eyeball_invuln"
+	"$detailscale" "1"
+	"$detailblendfactor" "1"
+	"$detailblendmode" "5"
+
+	"$cloakPassEnabled" "1"
+	"Proxies"
+	{
+		"spy_invis" // wmodel and team color cloak support
+		{
+		}
+		"invis" // vmodel cloak support
+		{
+		}
+	}
+}

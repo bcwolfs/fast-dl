@@ -1,0 +1,71 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "console\models\oneshot\niko_zombie"
+	
+	//"$detail" "models\oneshot\eyes"
+	//"$detailscale" "1"        //scales the detail texture to same size as diffuse.
+	//"$detailblendfactor" "1"  //lower values make the texture less visible. 0.0 - 1.0
+	//"$detailblendmode" "5"    //6 also works.
+	
+	"$detail" "effects/tiledfire/fireLayeredSlowTiled512.vtf"	
+	"$detailscale" "5"
+	"$detailblendfactor" .01
+	"$detailblendmode" 6
+
+	"$yellow" "0"
+	"$one" "1"
+	
+	//$selfillum 1
+	//$selfillummask "models\oneshot\eyesMask"
+	
+	// Does not work with selfillum masks
+	//"$phong" "1"
+	//"$phongexponent" "20"
+	//"$phongboost" ".3"	
+	//"$phongfresnelranges"	"[.3 1 8]"
+	
+	// lightwarps do not work with selfillum. The eyes should be a seperate texture
+	"$lightwarptexture" "console/models/oneshot/celShade"
+	"$halflambert" "0"
+	
+	// Rim lighting parameters
+	"$rimlight" "1"												// To enable rim lighting (requires phong)
+	"$rimlightexponent" "4"										// Exponent for phong component of rim lighting	
+	"$rimlightboost" "2"		
+	
+	"$cloakPassEnabled" "1"
+	"Proxies"
+	{
+		"spy_invis" //wmodel and team color cloak support
+		{
+		}
+		"invis" //vmodel cloak support
+		{
+		}
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$detail"
+			"animatedtextureframenumvar" "$detailframe"
+			"animatedtextureframerate" 30
+		}
+		"BurnLevel"
+		{
+			"resultVar" "$detailblendfactor"
+		}
+		"YellowLevel"
+		{
+			"resultVar" "$yellow"
+		}
+		"Equals"
+		{
+			"srcVar1" "$yellow"
+			"resultVar" "$color2"
+		}
+		"Equals"
+		{
+			"srcVar1"  "$yellow"
+			"resultVar" "$selfillumtint"
+		}
+
+	}
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "console/models/player/demo/susie_body_dw_blu"
+	"$nocull" 1
+}

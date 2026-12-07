@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/player/engineer/Born_red_in"
+	"$translucent" 1
+}

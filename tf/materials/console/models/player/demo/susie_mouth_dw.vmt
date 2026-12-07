@@ -1,0 +1,18 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "console/models/player/demo/susie_mouth_dw"
+    "$nocull" "1"
+    "$nodecal" "1"
+    "$model" "1"
+    "$alphatest" "1"
+    "$translucent" "1"
+
+ 
+    "$phong" "1"
+    "$phongexponent" "80"
+    "$phongboost" "0"
+    "$halflambert" "1"
+
+ 
+         }
+
